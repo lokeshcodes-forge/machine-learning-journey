@@ -1,0 +1,29 @@
+
+import numpy as np
+from statistics import mode
+
+sales = [ 100,200,200,300,400,500,600]
+print ("descriptive_statistics")
+mean_value = sum(sales)/len(sales)
+median_value = sorted (sales)[len(sales)//2]
+mode_value=mode(sales)
+range_value = max(sales)-min(sales)
+print(mean_value)
+print(median_value)
+print(mode_value)
+print("Min:",min(sales))
+print("Max:",max(sales))
+print(range_value)
+data = np.array(sales)
+print("mean:",np.mean(data))
+print("median:",np.median(data))
+print("standard Devation:",np.std(data))
+print("variance:",np.var(data))
+print("minimum:",np.min(data))
+print("maximum:",np.max(data))
+print("sum:",np.sum(data))
+
+print("total sales:",np.sum(data))
+print("average sales :",np.mean(data))
+print("sales varition:",np.std(data))
+
